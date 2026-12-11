@@ -1,4 +1,45 @@
 
+## [1.1.3](https://github.com/m13tLabs/openjarvis/compare/v1.1.2...v1.1.3) (2026-12-11)
+
+### Dependency Updates
+
+* **deps:** Update dependency mcp-remote to v0.16.6 ([cbc886c](https://github.com/m13tLabs/openjarvis/commit/cbc886cbe82a10e56c9eed5ea4ee2776ab436c7a))
+
+* **deps:** Update ghcr.io/m13tlabs/openjarvis-base docker tag to v2026.11.11 ([f5a732e](https://github.com/m13tLabs/openjarvis/commit/f5a732eb5d8143b856a7542cdee7d6cf25ed6b19))
+
+* **deps:** Update dependency @baruchiro/paperless-mcp to v2.3.0 ([e1a3560](https://github.com/m13tLabs/openjarvis/commit/e1a356056d595dc1b529642642b6813bb832fc8c))
+
+* **deps:** Update ghcr.io/m13tlabs/openjarvis-base docker tag to v2026.11.18 ([f6e3c54](https://github.com/m13tLabs/openjarvis/commit/f6e3c548d0d115525242e8ca05efabd7a2f64dab))
+
+* **deps:** Update dependency mcp-remote to v0.16.7 ([abec5a7](https://github.com/m13tLabs/openjarvis/commit/abec5a71b4ab206935d624341898f8439bacec53))
+
+* **deps:** Update ghcr.io/m13tlabs/openjarvis-base docker tag to v2026.11.25 ([f1e7eef](https://github.com/m13tLabs/openjarvis/commit/f1e7eef5db78ad4ffe6d85325d8805212d36da56))
+
+* **deps:** Update dependency mcp-remote to v0.16.8 ([1083739](https://github.com/m13tLabs/openjarvis/commit/1083739b68727bf6d84679461e11acc958d806f5))
+
+* **deps:** Update dependency mcp-remote to v0.17.1 ([be479e4](https://github.com/m13tLabs/openjarvis/commit/be479e4a62b6a34f09c96a47fbfe0d924c75a80f))
+
+* **deps:** Update dependency mcp-remote to v0.17.2 ([ff33f4d](https://github.com/m13tLabs/openjarvis/commit/ff33f4dd6f088647089387cbbd990693331ae6e3))
+
+* **deps:** Update dependency @baruchiro/paperless-mcp to v2.3.1 ([93a8920](https://github.com/m13tLabs/openjarvis/commit/93a89209c3dbcaacb39788e87c393f42771e9e73))
+
+* **deps:** Update ghcr.io/m13tlabs/openjarvis-base docker tag to v2026.12.02 ([2438bf6](https://github.com/m13tLabs/openjarvis/commit/2438bf649ec037a498b4bc4c46766b3aecd21c9a))
+
+* **deps:** Update dependency mcp-remote to v0.17.4 ([d48fb4c](https://github.com/m13tLabs/openjarvis/commit/d48fb4c72b14577d51cd39aad8f25a538c94be97))
+
+* **deps:** Update dependency mcp-remote to v0.17.5 ([16cc6b1](https://github.com/m13tLabs/openjarvis/commit/16cc6b1b56ed181cca59130cdb133e892dafcdc2))
+
+* **deps:** Update dependency mcp-remote to v0.18.1 ([24f15c7](https://github.com/m13tLabs/openjarvis/commit/24f15c7be5f41558ce3e28835dc4c191c109e996))
+
+* **deps:** Update ghcr.io/m13tlabs/openjarvis-base docker tag to v2026.12.09 ([3f3f722](https://github.com/m13tLabs/openjarvis/commit/3f3f7227836d028f6a398e63f2b2610ad5655a63))
+
+* **deps:** Update nvidia/cuda docker tag to v13.5.1 ([b709f85](https://github.com/m13tLabs/openjarvis/commit/b709f856c60bde1806d5a2bcf62bbff77b86e8c7))
+
+* **deps:** Update ghcr.io/m13tlabs/openjarvis-base docker tag to v2026.12.11 ([32c5acb](https://github.com/m13tLabs/openjarvis/commit/32c5acba716a68d3a91a9f9289764d10e6a9c8c4))
+
+
+
+
 ## [1.1.2](https://github.com/m13tLabs/openjarvis/compare/v1.1.1...v1.1.2) (2026-11-10)
 
 ### Dependency Updates
